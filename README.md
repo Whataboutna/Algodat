@@ -3,7 +3,7 @@ Name: Nathan Christian Loilewen <br>
 NIM: F1D02510128 <br>
 Class: A
 
-![Why is Cyber Security Needed?](gambar.png)
+![Why is Cyber Security Needed?](MIMSE.png)
 
 User: CL. Nathan
 
