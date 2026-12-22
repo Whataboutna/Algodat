@@ -1,5 +1,6 @@
-Name: Nathan Christian Loilewen
-NIM: F1D02510128
+<h1 align="center">MIMSE</h1>
+Name: Nathan Christian Loilewen <br>
+NIM: F1D02510128 <br>
 Class: A
 
 ![Why is Cyber Security Needed?](gambar.png)
